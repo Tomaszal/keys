@@ -20,6 +20,10 @@
       };
 
       flake = {
+        age = {
+          fallback = ./age/fallback.pub;
+        };
+
         pgp = {
           fallback = ./pgp/fallback.asc;
           yubikey.piv-agent = ./pgp/yubikey-15892608/piv-agent.asc;
