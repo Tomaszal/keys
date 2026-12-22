@@ -24,11 +24,6 @@
           fallback = ./age/fallback.pub;
         };
 
-        pgp = {
-          fallback = ./pgp/fallback.asc;
-          yubikey.piv-agent = ./pgp/yubikey-15892608/piv-agent.asc;
-        };
-
         ssh = {
           fallback = ./ssh/fallback.pub;
           yubikey.piv-agent.touch-policy = {
